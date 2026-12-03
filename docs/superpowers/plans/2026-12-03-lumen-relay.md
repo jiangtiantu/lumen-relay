@@ -8,4 +8,4 @@
 
 - [x] Design four distinct, solvable puzzles and factor out beam traversal.
 - [x] Implement keyboard/touch controls, hints, undo, restart and a campaign finish.
-- [ ] Verify rules, complete browser games, then publish and smoke-test the isolated origin.
+- [x] Verify rules, complete browser games, then publish and smoke-test the isolated origin.

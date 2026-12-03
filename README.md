@@ -6,7 +6,7 @@ Turn mirrors to guide a beam through every amber relay and into the receiver acr
 
 ## Play
 
-Open the game site. Tap or click a mirror to turn it. You can also use the arrow keys to select a mirror and Enter or Space to rotate it. A sector clears when the beam reaches the receiver after touching every required relay. Use Hint, Undo or Restart Sector if you get stuck. Clear all four to finish, then choose Play Again.
+[Play Lumen Relay in your browser](https://game.sora-harbor.de5.net/). Tap or click a mirror to turn it. You can also use the arrow keys to select a mirror and Enter or Space to rotate it. A sector clears when the beam reaches the receiver after touching every required relay. Use Hint, Undo or Restart Sector if you get stuck. Clear all four to finish, then choose Play Again.
 
 ## Run locally
 
