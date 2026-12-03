@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Turn mirrors and light the relay through four orbital sectors. An original browser puzzle by Low Orbit Workshop.">
+<meta name="theme-color" content="#101916"><title>Lumen Relay | Low Orbit Workshop</title><link rel="icon" href="./signal.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"></head>
+<body><main class="shell">
+<header class="mast"><a class="brand" href="./"><img src="./signal.svg" alt=""> LOW ORBIT WORKSHOP</a><span class="tag"><i></i> PLAYABLE EDITION <small>01</small></span></header>
+<section class="intro"><p class="kicker">FIELD NOTES / AN OPTICAL PUZZLE</p><h1>Lumen <em>Relay</em></h1><p>Turn mirrors to guide a beam through every amber relay and into the receiver.</p></section>
+<section class="console" aria-labelledby="sector-title">
+<div class="board-panel"><header class="board-head"><div><p class="label" id="sector-number"></p><h2 id="sector-title"></h2></div><div class="counter"><span>MOVES</span><strong id="moves">00</strong></div></header>
+<div class="board-shell"><div class="grid" id="grid" aria-label="Mirror board"></div><svg class="optics" id="optics" aria-hidden="true"></svg></div>
+<div id="signal" class="signal" role="status"></div></div>
+<aside class="side" aria-label="Mission controls"><div class="brief"><p class="label">MISSION BRIEF</p><h2 id="brief-title">Bring the station online.</h2><p id="brief-text"></p></div>
+<div class="progress" id="progress" aria-label="Campaign progress"></div>
+<div class="legend"><span><b class="outlet"></b> Emitter / receiver</span><span><b class="relay"></b> Required relay</span><span><b class="mirror"></b> Turnable mirror</span></div>
+<div class="actions"><button id="hint" class="solid">Show a hint <span>?</span></button><button id="undo" class="soft">Undo</button><button id="restart" class="soft">Restart sector</button></div>
+<p class="help" id="help">Tap a mirror or use arrow keys to select one and Enter to turn it.</p><button id="advance" class="solid advance" hidden>Next sector <span>→</span></button>
+</aside></section><footer><span>LOW ORBIT WORKSHOP</span><span>No account. No downloads. Just light.</span></footer>
+</main><script type="module" src="./app.mjs"></script></body></html>
